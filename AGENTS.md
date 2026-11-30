@@ -13,7 +13,7 @@ C# BepInEx 5 plugin (netstandard2.1) that lets Mortar query a running game: the 
 
 ## Verify
 
-`gate` is the offline gate ([HUMANS.md](HUMANS.md)); `scripts/verify.sh` builds the DLL once and runs the suite against it. Nothing is merged on a red gate.
+`gate` is the offline gate ([HUMANS.md](HUMANS.md)); `scripts/verify.sh` builds the DLL once and gate's test step runs the suite against it. Nothing is merged on a red gate.
 
 ## Gate budget
 

@@ -11,7 +11,7 @@ dotnet build -c Release
 dotnet test --solution MortarBepInExBridge.slnx -c Release
 ```
 
-That builds the one DLL, which serves every Mono game: `src/MortarBepInExBridge/Games/<Game>/` rows are all compiled in and picked at start-up, so there is no per-game build. `scripts/verify.sh` builds once and runs the suite.
+That builds the one DLL, which serves every Mono game: `src/MortarBepInExBridge/Games/<Game>/` rows are all compiled in and picked at start-up, so there is no per-game build. `scripts/verify.sh` builds once; `gate` then runs the suite against that build.
 
 BepInEx comes from the `BepInEx.Core` package (nuget.bepinex.dev, listed in `nuget.config`). UnityEngine comes from the `UnityEngine.Modules` package (6000.6.6) on the same feed, so no game install is needed to build. Game assemblies are never committed.
 

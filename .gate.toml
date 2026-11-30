@@ -1,15 +1,19 @@
 # A killed dotnet process leaves its debug pipes and diagnostic socket in TMPDIR, and reused MSBuild nodes outlive the
 # run, so every dotnet gate turns both off.
 
-# verify.sh builds the one DLL and runs the suite against it; gate does not run its detected test step beside a declared
-# build. CI restores with --locked-mode, so a drifted packages.lock.json fails there; the detected build restores unlocked
-# and would pass it.
+# verify.sh builds the one DLL. CI restores with --locked-mode, so a drifted packages.lock.json fails there; the detected
+# build restores unlocked and would pass it.
 [gates.build]
 run = "scripts/verify.sh"
 env = { DOTNET_EnableDiagnostics = "0", MSBUILDDISABLENODEREUSE = "1" }
 
+# Every project sets EnforceCodeStyleInBuild and TreatWarningsAsErrors, so the build already fails on the style and analyzer
+# rules; only whitespace is left, and --folder checks it without loading the projects.
 [gates.format]
+run = "dotnet format whitespace --folder --verify-no-changes"
 env = { DOTNET_EnableDiagnostics = "0", MSBUILDDISABLENODEREUSE = "1" }
 
+# The test project is its own runner; `dotnet test` adds seconds of start-up around a sub-second suite.
 [gates.test]
+run = "dotnet tests/MortarBepInExBridge.Tests/bin/Release/net10.0/MortarBepInExBridge.Tests.dll"
 env = { DOTNET_EnableDiagnostics = "0", MSBUILDDISABLENODEREUSE = "1" }
