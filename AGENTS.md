@@ -15,7 +15,7 @@ C# BepInEx 5 plugin (netstandard2.1) that lets Mortar query a running game: the 
 
 `gate` is the offline gate ([HUMANS.md](HUMANS.md)); `scripts/verify.sh` builds the DLL once and gate's test step runs the suite against it. Nothing is merged on a red gate.
 
-## Gate budget
+## Gate
 
 `.gate.toml` makes the build restore with `--locked-mode` as CI does, so a drifted `packages.lock.json` fails locally too; the detected build restored unlocked. A cold run is mostly NuGet restore. The test gate runs the built test dll directly, so nothing repeats the build.
 
