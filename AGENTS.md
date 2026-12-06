@@ -17,5 +17,5 @@ C# BepInEx 5 plugin (netstandard2.1) that lets Mortar query a running game: the 
 
 ## Gate budget
 
-`.gate.toml` makes the build restore with `--locked-mode` as CI does, so a drifted `packages.lock.json` fails locally too; the detected build restored unlocked. A cold run is mostly NuGet restore. Build and test are chained because test runs `--no-build`, and nothing else repeats work.
+`.gate.toml` makes the build restore with `--locked-mode` as CI does, so a drifted `packages.lock.json` fails locally too; the detected build restored unlocked. A cold run is mostly NuGet restore. The test gate runs the built test dll directly, so nothing repeats the build.
 
