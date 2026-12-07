@@ -21,12 +21,13 @@
       },
       "Il2CppInterop.Runtime": {
         "type": "Direct",
-        "requested": "[1.5.3, )",
-        "resolved": "1.5.3",
-        "contentHash": "kV7UJ9Ra7kHAmFguM2DcD8CBiqM2PYSAUqb/0OajgrAw8yJKxSFmzOjcu653ZMLJ+kVi0XXEO/+uwEspKGCbLQ==",
+        "requested": "[1.6.0, )",
+        "resolved": "1.6.0",
+        "contentHash": "6BDkL9gDi6cpu94WqynJEdAXyChZbFvXmfhWch9JAXTIFB/idies1hLGFp7wEhUIJF04SgKcGfzWUauDabHjJQ==",
         "dependencies": {
           "Iced": "1.17.0",
-          "Il2CppInterop.Common": "1.5.3"
+          "Il2CppInterop.Common": "1.6.0",
+          "TerraFX.Interop.Windows": "10.0.22621.2"
         }
       },
       "AsmResolver": {
@@ -116,8 +117,8 @@
       },
       "Il2CppInterop.Common": {
         "type": "Transitive",
-        "resolved": "1.5.3",
-        "contentHash": "ziFbpzgXtqTvIwpfva9z3vlhjXrKYHfXDF5barssiFcc0YdFkQyT8FlIVQzDnycVdgPcKjzXD7goFaWddKg/KA==",
+        "resolved": "1.6.0",
+        "contentHash": "+XJLCBB2U5IzV+h/bFxLYgdeTPvX+CANsAL6SlZcpB4QrX2cXcRCXF+YWqqeHU+iUHpLb76hnAHm0VYiDlwuhw==",
         "dependencies": {
           "Iced": "1.17.0",
           "Microsoft.Extensions.Logging.Abstractions": "6.0.1",
@@ -882,6 +883,11 @@
           "Microsoft.NETCore.Targets": "1.1.0",
           "System.Runtime": "4.3.0"
         }
+      },
+      "TerraFX.Interop.Windows": {
+        "type": "Transitive",
+        "resolved": "10.0.22621.2",
+        "contentHash": "lORoYCoURS33Vi7PDvubRugLF2+l5v3rX2oVEqNhpBLjs3aZpqapRvTHPKVwsC+dGrsGuqJ/3yXuxVUb0vl3vg=="
       }
     }
   }

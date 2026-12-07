@@ -23,6 +23,6 @@
 
   <ItemGroup>
     <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.793" PrivateAssets="all" />
-    <PackageReference Include="Il2CppInterop.Runtime" Version="1.5.3" PrivateAssets="all" />
+    <PackageReference Include="Il2CppInterop.Runtime" Version="1.6.0" PrivateAssets="all" />
   </ItemGroup>
 </Project>
