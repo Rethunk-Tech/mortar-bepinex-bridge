@@ -26,9 +26,9 @@
       },
       "UnityEngine.Modules": {
         "type": "Direct",
-        "requested": "[6000.6.6, )",
-        "resolved": "6000.6.6",
-        "contentHash": "JD59oJ3XgUyvVYg4IJy70uVwNITvuaS4Z7ZzsUMQt52BqkznnkioaUJ7khWpRmA4Qc6a1Ecaj12iJUoaH8VJcw=="
+        "requested": "[6000.6.12, )",
+        "resolved": "6000.6.12",
+        "contentHash": "jRjHHDsU/Gi+F/UbcBZ4cwJVFxIT72N0NXekUs8IfYA+ZoXR+MaVUXKJ+rvCq8jPnE7oF0CvLLNzGZtxmvskOw=="
       },
       "Microsoft.NETCore.Platforms": {
         "type": "Transitive",
