@@ -14,9 +14,9 @@
       },
       "UnityEngine.Modules": {
         "type": "Direct",
-        "requested": "[6000.6.12, )",
-        "resolved": "6000.6.12",
-        "contentHash": "jRjHHDsU/Gi+F/UbcBZ4cwJVFxIT72N0NXekUs8IfYA+ZoXR+MaVUXKJ+rvCq8jPnE7oF0CvLLNzGZtxmvskOw=="
+        "requested": "[6000.7.0, )",
+        "resolved": "6000.7.0",
+        "contentHash": "fxoYAmDREDySXjZ54VbOE17Gq6uXaPh/uLcMeTzN9+IY4/v67W6iNGIJHdbGSE6hIqD+7I6DRs47zJHEnWO46w=="
       },
       "BepInEx.BaseLib": {
         "type": "Transitive",
