@@ -1,0 +1,3 @@
+[release]
+# rgit bumps the csproj <Version>; the two Plugin.Version constants must match it.
+prepare = ['sed -i -E "s/(const string Version = \")[^\"]*/\1$RGIT_RELEASE_VERSION/" src/MortarBepInExBridge/Plugin.cs src/MortarBepInExBridge.IL2CPP/Plugin.cs']
