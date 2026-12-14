@@ -21,7 +21,7 @@ BepInEx comes from the `BepInEx.Core` package (nuget.bepinex.dev, listed in `nug
 
 `scripts/package.sh` builds Release once, because one DLL serves every Mono game, and writes `dist/MortarBepInExBridge-<version>.zip` (plus `.sha256`) in the layout BepInEx-format installs and Mortar read: `manifest.json`, `icon.png` (256x256) and `README.md` at the zip root, `plugins/MortarBepInExBridge.dll`, and the startup-timing patcher `patchers/MortarBepInExBridge.Patcher.dll`. It also writes `MortarBepInExBridge-<version>-nexus.zip` for Nexus Mods: the same two dlls under `BepInEx/plugins/MortarBepInExBridge/` and `BepInEx/patchers/`, unpacked into the game folder as Vortex expects. `DIST=<dir>` writes elsewhere. `assets/icon.png` is Mortar's app icon scaled to 256x256.
 
-`<Version>` in the csproj is the only place the version is written, and `Plugin.Version` must match it. It fills `manifest.template.json`. To release: bump both, commit, tag `v<version>`. A `v*` tag runs `.github/workflows/ci.yml`:
+`<Version>` in the csproj is the only place the version is written, and `Plugin.Version` must match it. It fills `manifest.template.json`. To release: write the notes under `## [Unreleased]` in `CHANGELOG.md`, then `rgit release vX.Y.Z`: it dates the changelog, bumps both csproj files and (through `.rgit.toml`) both `Plugin.Version` constants, gates, pushes and tags with the changelog section as the annotation, which becomes the release body. A `v*` tag runs `.github/workflows/ci.yml`:
 
 | Job | What it does |
 | --- | --- |
