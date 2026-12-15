@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.7.2] - 2026-12-15
+
 ### Fixed
 
 - CI pins gate v0.10.6's real checksum.
