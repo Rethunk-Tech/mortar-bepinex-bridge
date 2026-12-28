@@ -2,9 +2,11 @@ name: ci
 
 on:
   push:
+    paths-ignore: ["AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "HUMANS.md", "SECURITY.md", "TODO.md", ".github/pull_request_template.md"]
     branches: [main]
     tags: ["v*"]
   pull_request:
+    paths-ignore: ["AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "HUMANS.md", "SECURITY.md", "TODO.md", ".github/pull_request_template.md"]
     branches: [main]
 
 permissions:
