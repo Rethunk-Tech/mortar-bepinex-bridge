@@ -48,8 +48,8 @@ jobs:
       - name: Install gate
         if: ${{ !cancelled() }}
         run: |
-          curl -fsSL --retry 18 --retry-delay 10 -o "$RUNNER_TEMP/gate" https://github.com/Rethunk-Tech/rethunk-gate-cli/releases/download/v0.14.0/gate-linux-amd64
-          echo "e8a803d4f1d5de5c10d79fb69547abad91637371179f746d255600630dd57779  $RUNNER_TEMP/gate" | sha256sum -c -
+          curl -fsSL --retry 18 --retry-delay 10 -o "$RUNNER_TEMP/gate" https://github.com/Rethunk-Tech/rethunk-gate-cli/releases/download/v0.15.0/gate-linux-amd64
+          echo "50cfa229c71ec11630e4c3351cdc3e607eeafdda8c5bc130ad2e92ffb9a5a213  $RUNNER_TEMP/gate" | sha256sum -c -
           chmod +x "$RUNNER_TEMP/gate"
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
       - if: ${{ !cancelled() }}
